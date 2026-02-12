@@ -1,0 +1,13 @@
+8️⃣ Real Production Scenario (Think Like DevOps)
+Senario
+“Website is down”
+Correct DevOps steps:
+
+1.Check service:
+  systemctl status nginx
+  
+2.If failed → check logs:
+  journalctl -u nginx
+  
+3.Fix config if needed
+  Restart service / Donot use kill- 9 as killing a process dont save logs, dont restart, and is unsafe

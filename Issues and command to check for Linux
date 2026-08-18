@@ -1,0 +1,34 @@
+| Issue                  | Check                   | Command                               |
+| ---------------------- | ----------------------- | ------------------------------------- |
+| **File permission**    | Owner/group/permissions | `ls -l file`                          |
+| **User groups**        | User's groups           | `id Rahul`                            |
+| **Execute permission** | Add execute             | `chmod g+x deploy.sh`                 |
+| **Sudo permission**    | Check sudo access       | `sudo -l -U Rahul`                    |
+| **Process**            | Find process            | `ps aux`                              |
+| **Process CPU**        | High CPU                | `top` / `ps aux --sort=-%cpu`         |
+| **Kill process**       | Stop process            | `kill PID`                            |
+| **Force kill**         | Process won't stop      | `kill -9 PID`                         |
+| **CPU count**          | Number of CPUs          | `nproc`                               |
+| **Memory**             | RAM usage               | `free -h`                             |
+| **Service status**     | Running/stopped         | `systemctl status nginx`              |
+| **Start service**      | Start                   | `systemctl start nginx`               |
+| **Restart service**    | Restart                 | `systemctl restart nginx`             |
+| **Reload config**      | Reload                  | `systemctl reload nginx`              |
+| **Enable at boot**     | Auto-start              | `systemctl enable nginx`              |
+| **Config error**       | Test Nginx              | `nginx -t`                            |
+| **Service logs**       | Check logs              | `journalctl -u nginx -n 20`           |
+| **Nginx logs**         | Error                   | `tail -n 20 /var/log/nginx/error.log` |
+| **Port listening?**    | Check port              | `ss -lntp \| grep :80`                |
+| **Local HTTP**         | Test Nginx              | `curl -I http://localhost`            |
+| **TCP connectivity**   | Test port               | `nc -vz IP PORT`                      |
+| **Routing**            | Check route             | `ip route`                            |
+| **Specific route**     | Route to destination    | `ip route get 8.8.8.8`                |
+| **DNS**                | Resolve hostname        | `nslookup hostname`                   |
+| **DNS details**        | DNS records             | `dig hostname`                        |
+| **DNS IP only**        | Quick lookup            | `dig hostname +short`                 |
+| **SSH config**         | Check actual config     | `ssh -G linux_1`                      |
+| **SSH debug**          | Debug SSH               | `ssh -v linux_1`                      |
+| **Packet capture**     | Watch traffic           | `sudo tcpdump -i ens5 tcp port 80`    |
+| **UFW**                | Firewall status         | `sudo ufw status`                     |
+| **nftables**           | Firewall rules          | `sudo nft list ruleset`               |
+| **iptables**           | Firewall rules          | `sudo iptables -L -n -v`              |
